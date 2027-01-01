@@ -1,12 +1,12 @@
 # Ponatinib / Asciminib nella LMC – Newsletter interna (ultimi 15 giorni)
-_Generata il: 2026-12-16_
+_Generata il: 2027-01-01_
 
 ## Newsletter interna – sintesi operativa
 
 **Messaggi chiave (da leggere in 60 secondi):**
-- Nel periodo emergono soprattutto temi su **TFR / stop terapia** (n=4).
-- Secondo filone: **Resistenza / T315I / mutazioni** (n=3).
-- Terzo filone: **Sequencing / linee di terapia** (n=3).
+- Nel periodo emergono soprattutto temi su **Safety e comorbidità** (n=3).
+- Secondo filone: **TFR / stop terapia** (n=2).
+- Terzo filone: **Sintesi (review/linee guida)** (n=2).
 
 **Cosa cambia per noi (azioni pratiche):**
 - Rivedere/rafforzare **monitoraggio cardiovascolare e interazioni** (es. anticoagulanti) nei pazienti in TKI.
@@ -22,303 +22,229 @@ _Generata il: 2026-12-16_
 
 ## Top 5 da leggere subito (ordinati per impatto)
 
-### 1) Real-world Italian experience with asciminib in chronic myeloid leukaemia-chronic phase: case series and drug profile overview.
-- **Rivista**: Annals of hematology | **Tipo**: Trial clinico
-- **Impact score**: 19
-- **Focus clinico**: Resistenza / T315I / mutazioni, TFR / stop terapia, Safety e comorbidità, Real-world (utilità pratica)
-- PMID: 43187797 | 10.1007/s00277-026-07284-7
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43187797/
+### 1) Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology.
+- **Rivista**: Cureus | **Tipo**: Linee guida / consenso
+- **Impact score**: 18
+- **Focus clinico**: TFR / stop terapia, Safety e comorbidità, Real-world (utilità pratica), Sintesi (review/linee guida)
+- PMID: 43261538 | 10.7759/cureus.120480
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43261538/
 
-- Tipo di studio/popolazione: Its efficacy has been demonstrated in both clinical trials and real-world settings, including heavily pretreated patients and those with T315I mutation.
-- Risultato chiave: Asciminib was administered for a median duration of 16.5 months.
-- Rilevanza clinica: Therefore, in this small real-world cohort of heavily pre-treated CML-CP patients with substantial comorbidity burden, asciminib demonstrated sustained efficacy and a favourable safety profile, particularly regarding cardiovascular tolerability.
-
----
-
-### 2) Update on CML-CP management: from choice of first-line therapy to treatment-free remission.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Review
-- **Impact score**: 10
-- **Focus clinico**: TFR / stop terapia, Sequencing / linee di terapia, Sintesi (review/linee guida)
-- PMID: 43171245 | 10.1182/hematology.2026000852
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171245/
-
-- Tipo di studio/popolazione: The introduction of tyrosine kinase inhibitors (TKIs) has revolutionized the treatment of chronic myeloid leukemia in chronic phase (CML-CP).
-- Risultato chiave: Resistant disease may be managed with an alternate second-generation TKI, asciminib, ponatinib (a third-generation TKI), or alloHCT.
-- Rilevanza clinica: In this article, we provide a review on the factors to consider when managing CML-CP, from first-line management to treatment discontinuation and treatment of resistant disease.
+- Tipo di studio/popolazione: Although randomised clinical trials provide robust population-level evidence on TKI efficacy and safety, translating these data into treatment decisions for individual patients can be challenging.
+- Risultato chiave: Methods A structured expert-opinion workshop was conducted using a modified Nominal Group Technique, with 21 experienced haematologists participating in evidence-informed discussion followed by anonymous voting.
+- Rilevanza clinica: Across the 315 profile-level voting instances, asciminib accounted for 207 selections (65.7%), imatinib for 79 (25.1%), dasatinib for 22 (7.0%), nilotinib for five (1.6%), and bosutinib for two (0.6%).
 
 ---
 
-### 3) Treating chronic myeloid leukemia during pregnancy.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Real-world / osservazionale
-- **Impact score**: 8
-- **Focus clinico**: TFR / stop terapia, Real-world (utilità pratica)
-- PMID: 43171220 | 10.1182/hematology.2026000854
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171220/
+### 2) Ponatinib cessation in chronic myelogenous leukemia patients in sustained deep molecular response: results of the PonaStop observational study.
+- **Rivista**: Haematologica | **Tipo**: Real-world / osservazionale
+- **Impact score**: 16
+- **Focus clinico**: Resistenza / T315I / mutazioni, TFR / stop terapia, Safety e comorbidità
+- PMID: 43230946 | 10.3324/haematol.2026.301546
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43230946/
 
-- Tipo di studio/popolazione: The management of chronic myeloid leukemia (CML) during pregnancy remains one of the most delicate intersections of hematologic oncology and maternal-fetal medicine.
-- Risultato chiave: CML has an annual incidence of approximately 1 per 100 000 pregnancies and represents about 10% of pregnancy-associated leukemia cases; up to 20% of pregnancy-related CML cases are diagnosed during pregnancy.
-- Rilevanza clinica: Through 4 illustrative clinical cases, this article explores evidence-based approaches to treating CML during pregnancy.
-
----
-
-### 4) Mesenchymal stromal cells and their extracellular vesicles in chronic myeloid leukemia: dual roles, therapeutic potential, and future perspectives.
-- **Rivista**: Medical oncology (Northwood, London, England) | **Tipo**: Review
-- **Impact score**: 5
-- **Focus clinico**: Resistenza / T315I / mutazioni, TFR / stop terapia, Sintesi (review/linee guida)
-- PMID: 43153034 | 10.1007/s12032-026-03540-y
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43153034/
-
-- Tipo di studio/popolazione: Chronic myeloid leukemia (CML) is a myeloproliferative neoplasm driven by the BCR::ABL1 oncogene.
-- Risultato chiave: Mesenchymal stromal cells (MSCs) and their extracellular vesicles (EVs) are important components of the bone marrow microenvironment (BMM) and may influence CML progression, therapeutic response, and TKI resistance.
-- Rilevanza clinica: A better understanding of MSC-leukemia interactions may help identify potential strategies to target persistent LSCs and improve long-term disease control in CML; however, clinical validation is still lacking and these approaches remain investigational.
+- Tipo di studio/popolazione: We describe here a bi-national observational cohort of 46 CP-CML patients achieving sustained DMR on ponatinib after multiple resistance or intolerance to prior TKIs or in the first line setting.
+- Risultato chiave: Survival without loss of MMR and without treatment was 80% at 6 months, 70-75% at 12 months, and then stabilized at 50.02% by years 4-5, with the median not reached over >8 years of follow-up.
+- Rilevanza clinica: Country-level practice patterns differed (more 45-mg daily dosing, longer time from initiation to durable response and longer exposure to ponatinib in France), paralleling with higher burden of arterial events during treatment.
 
 ---
 
-### 5) 25 Years of tyrosine kinase inhibitors for chronic myeloid leukemia: Mapping global availability.
-- **Rivista**: Journal of cancer policy | **Tipo**: Altro
-- **Impact score**: 3
-- **Focus clinico**: Sequencing / linee di terapia
-- PMID: 43148906 | 10.1016/j.jcpo.2026.100848
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43148906/
+### 3) Thrombopoietin receptor agonists for the management of tyrosine kinase inhibitor-induced thrombocytopenia in chronic myeloid leukemia: a narrative review.
+- **Rivista**: Frontiers in oncology | **Tipo**: Linee guida / consenso
+- **Impact score**: 12
+- **Focus clinico**: Dose strategy / consolidamento, Safety e comorbidità, Sequencing / linee di terapia, Sintesi (review/linee guida)
+- PMID: 43201971 | 10.3389/fonc.2026.2014359
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43201971/
 
-- Tipo di studio/popolazione: We mapped global availability of six TKIs used to treat CML (imatinib, dasatinib, nilotinib, bosutinib, ponatinib, and asciminib).
-- Risultato chiave: Imatinib was available in 125/129 (97%) countries.
-- Rilevanza clinica: Second and third-line TKIs were less widely available, with presence ranging from 47% of countries (dasatinib) to 79% (nilotinib), although 120/129 (93%) countries had at least two lines of therapy.
+- Tipo di studio/popolazione: Direct evidence is limited to one prospective single-arm trial (15 patients), one retrospective cohort (21 patients), and case reports, all using eltrombopag.
+- Risultato chiave: Platelet responses occurred in 12/15 (80%) and 16/21 (76.2%), but response definitions differed, relative dose intensity was not standardized, and molecular outcomes were not prespecified.
+- Rilevanza clinica: A 2026 case describes monitored coadministration with low-dose ponatinib, which does not negate this signal.
 
 ---
 
 ## Evidenze per domande cliniche
 
-### TFR / stop terapia (4)
+### Safety e comorbidità (3)
 
-### Real-world Italian experience with asciminib in chronic myeloid leukaemia-chronic phase: case series and drug profile overview.
-- **Rivista**: Annals of hematology | **Tipo**: Trial clinico
-- Impact score: 19
-- PMID: 43187797 | 10.1007/s00277-026-07284-7
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43187797/
-- Open Access (Europe PMC/PMC): non rilevato
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Its efficacy has been demonstrated in both clinical trials and real-world settings, including heavily pretreated patients and those with T315I mutation.
-- Risultato chiave: Asciminib was administered for a median duration of 16.5 months.
-- Rilevanza clinica: Therefore, in this small real-world cohort of heavily pre-treated CML-CP patients with substantial comorbidity burden, asciminib demonstrated sustained efficacy and a favourable safety profile, particularly regarding cardiovascular tolerability.
-
----
-
-### Update on CML-CP management: from choice of first-line therapy to treatment-free remission.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Review
-- Impact score: 10
-- PMID: 43171245 | 10.1182/hematology.2026000852
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171245/
-- Open Access (Europe PMC/PMC): sì (PMC13853003)
+### Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology.
+- **Rivista**: Cureus | **Tipo**: Linee guida / consenso
+- Impact score: 18
+- PMID: 43261538 | 10.7759/cureus.120480
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43261538/
+- Open Access (Europe PMC/PMC): sì (PMC13926591)
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: The introduction of tyrosine kinase inhibitors (TKIs) has revolutionized the treatment of chronic myeloid leukemia in chronic phase (CML-CP).
-- Risultato chiave: Resistant disease may be managed with an alternate second-generation TKI, asciminib, ponatinib (a third-generation TKI), or alloHCT.
-- Rilevanza clinica: In this article, we provide a review on the factors to consider when managing CML-CP, from first-line management to treatment discontinuation and treatment of resistant disease.
-
----
-
-### Treating chronic myeloid leukemia during pregnancy.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Real-world / osservazionale
-- Impact score: 8
-- PMID: 43171220 | 10.1182/hematology.2026000854
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171220/
-- Open Access (Europe PMC/PMC): sì (PMC13852962)
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: The management of chronic myeloid leukemia (CML) during pregnancy remains one of the most delicate intersections of hematologic oncology and maternal-fetal medicine.
-- Risultato chiave: CML has an annual incidence of approximately 1 per 100 000 pregnancies and represents about 10% of pregnancy-associated leukemia cases; up to 20% of pregnancy-related CML cases are diagnosed during pregnancy.
-- Rilevanza clinica: Through 4 illustrative clinical cases, this article explores evidence-based approaches to treating CML during pregnancy.
-
----
-
-### Mesenchymal stromal cells and their extracellular vesicles in chronic myeloid leukemia: dual roles, therapeutic potential, and future perspectives.
-- **Rivista**: Medical oncology (Northwood, London, England) | **Tipo**: Review
-- Impact score: 5
-- PMID: 43153034 | 10.1007/s12032-026-03540-y
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43153034/
-- Open Access (Europe PMC/PMC): non rilevato
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Chronic myeloid leukemia (CML) is a myeloproliferative neoplasm driven by the BCR::ABL1 oncogene.
-- Risultato chiave: Mesenchymal stromal cells (MSCs) and their extracellular vesicles (EVs) are important components of the bone marrow microenvironment (BMM) and may influence CML progression, therapeutic response, and TKI resistance.
-- Rilevanza clinica: A better understanding of MSC-leukemia interactions may help identify potential strategies to target persistent LSCs and improve long-term disease control in CML; however, clinical validation is still lacking and these approaches remain investigational.
-
----
-
-### Resistenza / T315I / mutazioni (3)
-
-### Real-world Italian experience with asciminib in chronic myeloid leukaemia-chronic phase: case series and drug profile overview.
-- **Rivista**: Annals of hematology | **Tipo**: Trial clinico
-- Impact score: 19
-- PMID: 43187797 | 10.1007/s00277-026-07284-7
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43187797/
-- Open Access (Europe PMC/PMC): sì (PMC13870126)
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Its efficacy has been demonstrated in both clinical trials and real-world settings, including heavily pretreated patients and those with T315I mutation.
-- Risultato chiave: Asciminib was administered for a median duration of 16.5 months.
-- Rilevanza clinica: Therefore, in this small real-world cohort of heavily pre-treated CML-CP patients with substantial comorbidity burden, asciminib demonstrated sustained efficacy and a favourable safety profile, particularly regarding cardiovascular tolerability.
+- Tipo di studio/popolazione: Although randomised clinical trials provide robust population-level evidence on TKI efficacy and safety, translating these data into treatment decisions for individual patients can be challenging.
+- Risultato chiave: Methods A structured expert-opinion workshop was conducted using a modified Nominal Group Technique, with 21 experienced haematologists participating in evidence-informed discussion followed by anonymous voting.
+- Rilevanza clinica: Across the 315 profile-level voting instances, asciminib accounted for 207 selections (65.7%), imatinib for 79 (25.1%), dasatinib for 22 (7.0%), nilotinib for five (1.6%), and bosutinib for two (0.6%).
 
 **Riassunto aggiuntivo (full text Open Access, estrattivo):**
-- Metodi (full text OA): Cases were eligible if patients were ≥ 18 years of age, had a confirmed diagnosis of Ph + CML-CP.
-- Risultato principale (full text OA): Case #6, a 37-year-old woman with CML (low risk score, ELTS) was enrolled in a clinical trial with nilotinib, achieving MMR.
-- Dettaglio utile (full text OA): In addition, some reports highlight the possibility to reach treatment free remission with asciminib even in patients highly pretreated [37].
-- Messaggio clinico (full text OA): Asciminib risk of AOEs is low as the rates of these events reported in the update results of phase I [18] and ASCEMBL [20] trials were, respectively, 8.7% (4.3% grade 3) and 5.1%.
+- Metodi (full text OA): The review synthesised data from pivotal clinical trials (e.g., International Randomized Study of Interferon and STI571 (IRIS), Dasatinib Versus Imatinib Study in Treatment-Naïve Chronic Myeloid Leukemia Patients (DASISION), Evaluating Nilotinib Efficacy and Safety in Clinical Trials-Newly Diagnosed Patients (ENESTnd), Bosutinib Trial in First-Line Chronic Myelogenous Leukemia Treatment (BFORE), and Asciminib Versus Investigator-Selected Tyrosine Kinase Inhibitor in Newly Diagnosed Chronic Myeloid Leukemia in Chronic Phase (ASC4FIRST)) long-term follow-up studies, TFR outcomes, and established safety profiles for imatinib, 2G TKIs (nilotinib, dasatinib, and bosutinib), and asciminib.
+- Risultato principale (full text OA): Safety Outcomes Expert polling generated ranked perceptions of haematological and non- haematological adverse event risk across frontline TKIs, as shown in Tables 2, 3.
+- Dettaglio utile (full text OA): Comorbidity Considerations Live polling demonstrated consistent expert agreement that comorbidity profiles influence frontline TKI selection in treatment-naïve patients with CML-CP (Table 4).
+- Messaggio clinico (full text OA): In a phase 3 trial, asciminib was found to induce rapid molecular responses, including MMR, MR4, and MR4.5, within the first year of therapy [13].
 
 ---
 
-### Mesenchymal stromal cells and their extracellular vesicles in chronic myeloid leukemia: dual roles, therapeutic potential, and future perspectives.
-- **Rivista**: Medical oncology (Northwood, London, England) | **Tipo**: Review
-- Impact score: 5
-- PMID: 43153034 | 10.1007/s12032-026-03540-y
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43153034/
+### Ponatinib cessation in chronic myelogenous leukemia patients in sustained deep molecular response: results of the PonaStop observational study.
+- **Rivista**: Haematologica | **Tipo**: Real-world / osservazionale
+- Impact score: 16
+- PMID: 43230946 | 10.3324/haematol.2026.301546
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43230946/
 - Open Access (Europe PMC/PMC): non rilevato
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Chronic myeloid leukemia (CML) is a myeloproliferative neoplasm driven by the BCR::ABL1 oncogene.
-- Risultato chiave: Mesenchymal stromal cells (MSCs) and their extracellular vesicles (EVs) are important components of the bone marrow microenvironment (BMM) and may influence CML progression, therapeutic response, and TKI resistance.
-- Rilevanza clinica: A better understanding of MSC-leukemia interactions may help identify potential strategies to target persistent LSCs and improve long-term disease control in CML; however, clinical validation is still lacking and these approaches remain investigational.
+- Tipo di studio/popolazione: We describe here a bi-national observational cohort of 46 CP-CML patients achieving sustained DMR on ponatinib after multiple resistance or intolerance to prior TKIs or in the first line setting.
+- Risultato chiave: Survival without loss of MMR and without treatment was 80% at 6 months, 70-75% at 12 months, and then stabilized at 50.02% by years 4-5, with the median not reached over >8 years of follow-up.
+- Rilevanza clinica: Country-level practice patterns differed (more 45-mg daily dosing, longer time from initiation to durable response and longer exposure to ponatinib in France), paralleling with higher burden of arterial events during treatment.
 
 ---
 
-### Management of chronic myeloid leukemia in blast phase.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Preclinico / laboratorio
-- Impact score: 2
-- PMID: 43171215 | 10.1182/hematology.2026000853
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171215/
-- Open Access (Europe PMC/PMC): sì (PMC13852972)
+### Thrombopoietin receptor agonists for the management of tyrosine kinase inhibitor-induced thrombocytopenia in chronic myeloid leukemia: a narrative review.
+- **Rivista**: Frontiers in oncology | **Tipo**: Linee guida / consenso
+- Impact score: 12
+- PMID: 43201971 | 10.3389/fonc.2026.2014359
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43201971/
+- Open Access (Europe PMC/PMC): sì (PMC13875656)
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Blast-phase chronic myeloid leukemia (CML-BP) remains the most challenging manifestation of CML despite major advances achieved with the introduction of BCR::ABL1 tyrosine kinase inhibitors (TKIs).
-- Risultato chiave: CML-BP is currently defined by the presence of ≥20% blasts in blood or bone marrow and/or extramedullary blast proliferation.
-- Rilevanza clinica: Emerging therapies, including asciminib-based combinations, immunotherapeutic approaches, and genomically guided treatment strategies, offer promise for improving long-term outcomes in this high-risk disease.
+- Tipo di studio/popolazione: Direct evidence is limited to one prospective single-arm trial (15 patients), one retrospective cohort (21 patients), and case reports, all using eltrombopag.
+- Risultato chiave: Platelet responses occurred in 12/15 (80%) and 16/21 (76.2%), but response definitions differed, relative dose intensity was not standardized, and molecular outcomes were not prespecified.
+- Rilevanza clinica: A 2026 case describes monitored coadministration with low-dose ponatinib, which does not negate this signal.
 
 ---
 
-### Sequencing / linee di terapia (3)
+### TFR / stop terapia (2)
 
-### Update on CML-CP management: from choice of first-line therapy to treatment-free remission.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Review
-- Impact score: 10
-- PMID: 43171245 | 10.1182/hematology.2026000852
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171245/
-- Open Access (Europe PMC/PMC): sì (PMC13853003)
+### Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology.
+- **Rivista**: Cureus | **Tipo**: Linee guida / consenso
+- Impact score: 18
+- PMID: 43261538 | 10.7759/cureus.120480
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43261538/
+- Open Access (Europe PMC/PMC): sì (PMC13926591)
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: The introduction of tyrosine kinase inhibitors (TKIs) has revolutionized the treatment of chronic myeloid leukemia in chronic phase (CML-CP).
-- Risultato chiave: Resistant disease may be managed with an alternate second-generation TKI, asciminib, ponatinib (a third-generation TKI), or alloHCT.
-- Rilevanza clinica: In this article, we provide a review on the factors to consider when managing CML-CP, from first-line management to treatment discontinuation and treatment of resistant disease.
+- Tipo di studio/popolazione: Although randomised clinical trials provide robust population-level evidence on TKI efficacy and safety, translating these data into treatment decisions for individual patients can be challenging.
+- Risultato chiave: Methods A structured expert-opinion workshop was conducted using a modified Nominal Group Technique, with 21 experienced haematologists participating in evidence-informed discussion followed by anonymous voting.
+- Rilevanza clinica: Across the 315 profile-level voting instances, asciminib accounted for 207 selections (65.7%), imatinib for 79 (25.1%), dasatinib for 22 (7.0%), nilotinib for five (1.6%), and bosutinib for two (0.6%).
 
 ---
 
-### 25 Years of tyrosine kinase inhibitors for chronic myeloid leukemia: Mapping global availability.
-- **Rivista**: Journal of cancer policy | **Tipo**: Altro
-- Impact score: 3
-- PMID: 43148906 | 10.1016/j.jcpo.2026.100848
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43148906/
+### Ponatinib cessation in chronic myelogenous leukemia patients in sustained deep molecular response: results of the PonaStop observational study.
+- **Rivista**: Haematologica | **Tipo**: Real-world / osservazionale
+- Impact score: 16
+- PMID: 43230946 | 10.3324/haematol.2026.301546
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43230946/
 - Open Access (Europe PMC/PMC): non rilevato
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: We mapped global availability of six TKIs used to treat CML (imatinib, dasatinib, nilotinib, bosutinib, ponatinib, and asciminib).
-- Risultato chiave: Imatinib was available in 125/129 (97%) countries.
-- Rilevanza clinica: Second and third-line TKIs were less widely available, with presence ranging from 47% of countries (dasatinib) to 79% (nilotinib), although 120/129 (93%) countries had at least two lines of therapy.
-
----
-
-### Management of chronic myeloid leukemia in blast phase.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Preclinico / laboratorio
-- Impact score: 2
-- PMID: 43171215 | 10.1182/hematology.2026000853
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171215/
-- Open Access (Europe PMC/PMC): non rilevato
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Blast-phase chronic myeloid leukemia (CML-BP) remains the most challenging manifestation of CML despite major advances achieved with the introduction of BCR::ABL1 tyrosine kinase inhibitors (TKIs).
-- Risultato chiave: CML-BP is currently defined by the presence of ≥20% blasts in blood or bone marrow and/or extramedullary blast proliferation.
-- Rilevanza clinica: Emerging therapies, including asciminib-based combinations, immunotherapeutic approaches, and genomically guided treatment strategies, offer promise for improving long-term outcomes in this high-risk disease.
-
----
-
-### Real-world (utilità pratica) (2)
-
-### Real-world Italian experience with asciminib in chronic myeloid leukaemia-chronic phase: case series and drug profile overview.
-- **Rivista**: Annals of hematology | **Tipo**: Trial clinico
-- Impact score: 19
-- PMID: 43187797 | 10.1007/s00277-026-07284-7
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43187797/
-- Open Access (Europe PMC/PMC): non rilevato
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Its efficacy has been demonstrated in both clinical trials and real-world settings, including heavily pretreated patients and those with T315I mutation.
-- Risultato chiave: Asciminib was administered for a median duration of 16.5 months.
-- Rilevanza clinica: Therefore, in this small real-world cohort of heavily pre-treated CML-CP patients with substantial comorbidity burden, asciminib demonstrated sustained efficacy and a favourable safety profile, particularly regarding cardiovascular tolerability.
-
----
-
-### Treating chronic myeloid leukemia during pregnancy.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Real-world / osservazionale
-- Impact score: 8
-- PMID: 43171220 | 10.1182/hematology.2026000854
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171220/
-- Open Access (Europe PMC/PMC): sì (PMC13852962)
-
-**Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: The management of chronic myeloid leukemia (CML) during pregnancy remains one of the most delicate intersections of hematologic oncology and maternal-fetal medicine.
-- Risultato chiave: CML has an annual incidence of approximately 1 per 100 000 pregnancies and represents about 10% of pregnancy-associated leukemia cases; up to 20% of pregnancy-related CML cases are diagnosed during pregnancy.
-- Rilevanza clinica: Through 4 illustrative clinical cases, this article explores evidence-based approaches to treating CML during pregnancy.
+- Tipo di studio/popolazione: We describe here a bi-national observational cohort of 46 CP-CML patients achieving sustained DMR on ponatinib after multiple resistance or intolerance to prior TKIs or in the first line setting.
+- Risultato chiave: Survival without loss of MMR and without treatment was 80% at 6 months, 70-75% at 12 months, and then stabilized at 50.02% by years 4-5, with the median not reached over >8 years of follow-up.
+- Rilevanza clinica: Country-level practice patterns differed (more 45-mg daily dosing, longer time from initiation to durable response and longer exposure to ponatinib in France), paralleling with higher burden of arterial events during treatment.
 
 ---
 
 ### Sintesi (review/linee guida) (2)
 
-### Update on CML-CP management: from choice of first-line therapy to treatment-free remission.
-- **Rivista**: Hematology. American Society of Hematology. Education Program | **Tipo**: Review
-- Impact score: 10
-- PMID: 43171245 | 10.1182/hematology.2026000852
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43171245/
-- Open Access (Europe PMC/PMC): sì (PMC13853003)
+### Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology.
+- **Rivista**: Cureus | **Tipo**: Linee guida / consenso
+- Impact score: 18
+- PMID: 43261538 | 10.7759/cureus.120480
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43261538/
+- Open Access (Europe PMC/PMC): sì (PMC13926591)
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: The introduction of tyrosine kinase inhibitors (TKIs) has revolutionized the treatment of chronic myeloid leukemia in chronic phase (CML-CP).
-- Risultato chiave: Resistant disease may be managed with an alternate second-generation TKI, asciminib, ponatinib (a third-generation TKI), or alloHCT.
-- Rilevanza clinica: In this article, we provide a review on the factors to consider when managing CML-CP, from first-line management to treatment discontinuation and treatment of resistant disease.
+- Tipo di studio/popolazione: Although randomised clinical trials provide robust population-level evidence on TKI efficacy and safety, translating these data into treatment decisions for individual patients can be challenging.
+- Risultato chiave: Methods A structured expert-opinion workshop was conducted using a modified Nominal Group Technique, with 21 experienced haematologists participating in evidence-informed discussion followed by anonymous voting.
+- Rilevanza clinica: Across the 315 profile-level voting instances, asciminib accounted for 207 selections (65.7%), imatinib for 79 (25.1%), dasatinib for 22 (7.0%), nilotinib for five (1.6%), and bosutinib for two (0.6%).
+
+**Riassunto aggiuntivo (full text Open Access, estrattivo):**
+- Metodi (full text OA): The review synthesised data from pivotal clinical trials (e.g., International Randomized Study of Interferon and STI571 (IRIS), Dasatinib Versus Imatinib Study in Treatment-Naïve Chronic Myeloid Leukemia Patients (DASISION), Evaluating Nilotinib Efficacy and Safety in Clinical Trials-Newly Diagnosed Patients (ENESTnd), Bosutinib Trial in First-Line Chronic Myelogenous Leukemia Treatment (BFORE), and Asciminib Versus Investigator-Selected Tyrosine Kinase Inhibitor in Newly Diagnosed Chronic Myeloid Leukemia in Chronic Phase (ASC4FIRST)) long-term follow-up studies, TFR outcomes, and established safety profiles for imatinib, 2G TKIs (nilotinib, dasatinib, and bosutinib), and asciminib.
+- Risultato principale (full text OA): Safety Outcomes Expert polling generated ranked perceptions of haematological and non- haematological adverse event risk across frontline TKIs, as shown in Tables 2, 3.
+- Dettaglio utile (full text OA): Comorbidity Considerations Live polling demonstrated consistent expert agreement that comorbidity profiles influence frontline TKI selection in treatment-naïve patients with CML-CP (Table 4).
+- Messaggio clinico (full text OA): In a phase 3 trial, asciminib was found to induce rapid molecular responses, including MMR, MR4, and MR4.5, within the first year of therapy [13].
 
 ---
 
-### Mesenchymal stromal cells and their extracellular vesicles in chronic myeloid leukemia: dual roles, therapeutic potential, and future perspectives.
-- **Rivista**: Medical oncology (Northwood, London, England) | **Tipo**: Review
-- Impact score: 5
-- PMID: 43153034 | 10.1007/s12032-026-03540-y
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43153034/
+### Thrombopoietin receptor agonists for the management of tyrosine kinase inhibitor-induced thrombocytopenia in chronic myeloid leukemia: a narrative review.
+- **Rivista**: Frontiers in oncology | **Tipo**: Linee guida / consenso
+- Impact score: 12
+- PMID: 43201971 | 10.3389/fonc.2026.2014359
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43201971/
+- Open Access (Europe PMC/PMC): sì (PMC13875656)
+
+**Mini-riassunto (da abstract, estrattivo):**
+- Tipo di studio/popolazione: Direct evidence is limited to one prospective single-arm trial (15 patients), one retrospective cohort (21 patients), and case reports, all using eltrombopag.
+- Risultato chiave: Platelet responses occurred in 12/15 (80%) and 16/21 (76.2%), but response definitions differed, relative dose intensity was not standardized, and molecular outcomes were not prespecified.
+- Rilevanza clinica: A 2026 case describes monitored coadministration with low-dose ponatinib, which does not negate this signal.
+
+---
+
+### Real-world (utilità pratica) (1)
+
+### Optimising Frontline Tyrosine Kinase Inhibitor Selection in Chronic Myeloid Leukaemia in Chronic Phase: An Expert Panel Consensus Using Patient Profile-Based Voting Methodology.
+- **Rivista**: Cureus | **Tipo**: Linee guida / consenso
+- Impact score: 18
+- PMID: 43261538 | 10.7759/cureus.120480
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43261538/
+- Open Access (Europe PMC/PMC): sì (PMC13926591)
+
+**Mini-riassunto (da abstract, estrattivo):**
+- Tipo di studio/popolazione: Although randomised clinical trials provide robust population-level evidence on TKI efficacy and safety, translating these data into treatment decisions for individual patients can be challenging.
+- Risultato chiave: Methods A structured expert-opinion workshop was conducted using a modified Nominal Group Technique, with 21 experienced haematologists participating in evidence-informed discussion followed by anonymous voting.
+- Rilevanza clinica: Across the 315 profile-level voting instances, asciminib accounted for 207 selections (65.7%), imatinib for 79 (25.1%), dasatinib for 22 (7.0%), nilotinib for five (1.6%), and bosutinib for two (0.6%).
+
+---
+
+### Resistenza / T315I / mutazioni (1)
+
+### Ponatinib cessation in chronic myelogenous leukemia patients in sustained deep molecular response: results of the PonaStop observational study.
+- **Rivista**: Haematologica | **Tipo**: Real-world / osservazionale
+- Impact score: 16
+- PMID: 43230946 | 10.3324/haematol.2026.301546
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43230946/
 - Open Access (Europe PMC/PMC): non rilevato
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Chronic myeloid leukemia (CML) is a myeloproliferative neoplasm driven by the BCR::ABL1 oncogene.
-- Risultato chiave: Mesenchymal stromal cells (MSCs) and their extracellular vesicles (EVs) are important components of the bone marrow microenvironment (BMM) and may influence CML progression, therapeutic response, and TKI resistance.
-- Rilevanza clinica: A better understanding of MSC-leukemia interactions may help identify potential strategies to target persistent LSCs and improve long-term disease control in CML; however, clinical validation is still lacking and these approaches remain investigational.
+- Tipo di studio/popolazione: We describe here a bi-national observational cohort of 46 CP-CML patients achieving sustained DMR on ponatinib after multiple resistance or intolerance to prior TKIs or in the first line setting.
+- Risultato chiave: Survival without loss of MMR and without treatment was 80% at 6 months, 70-75% at 12 months, and then stabilized at 50.02% by years 4-5, with the median not reached over >8 years of follow-up.
+- Rilevanza clinica: Country-level practice patterns differed (more 45-mg daily dosing, longer time from initiation to durable response and longer exposure to ponatinib in France), paralleling with higher burden of arterial events during treatment.
 
 ---
 
-### Safety e comorbidità (1)
+### Dose strategy / consolidamento (1)
 
-### Real-world Italian experience with asciminib in chronic myeloid leukaemia-chronic phase: case series and drug profile overview.
-- **Rivista**: Annals of hematology | **Tipo**: Trial clinico
-- Impact score: 19
-- PMID: 43187797 | 10.1007/s00277-026-07284-7
-- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43187797/
-- Open Access (Europe PMC/PMC): sì (PMC13870126)
+### Thrombopoietin receptor agonists for the management of tyrosine kinase inhibitor-induced thrombocytopenia in chronic myeloid leukemia: a narrative review.
+- **Rivista**: Frontiers in oncology | **Tipo**: Linee guida / consenso
+- Impact score: 12
+- PMID: 43201971 | 10.3389/fonc.2026.2014359
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43201971/
+- Open Access (Europe PMC/PMC): sì (PMC13875656)
 
 **Mini-riassunto (da abstract, estrattivo):**
-- Tipo di studio/popolazione: Its efficacy has been demonstrated in both clinical trials and real-world settings, including heavily pretreated patients and those with T315I mutation.
-- Risultato chiave: Asciminib was administered for a median duration of 16.5 months.
-- Rilevanza clinica: Therefore, in this small real-world cohort of heavily pre-treated CML-CP patients with substantial comorbidity burden, asciminib demonstrated sustained efficacy and a favourable safety profile, particularly regarding cardiovascular tolerability.
+- Tipo di studio/popolazione: Direct evidence is limited to one prospective single-arm trial (15 patients), one retrospective cohort (21 patients), and case reports, all using eltrombopag.
+- Risultato chiave: Platelet responses occurred in 12/15 (80%) and 16/21 (76.2%), but response definitions differed, relative dose intensity was not standardized, and molecular outcomes were not prespecified.
+- Rilevanza clinica: A 2026 case describes monitored coadministration with low-dose ponatinib, which does not negate this signal.
+
+---
+
+### Sequencing / linee di terapia (1)
+
+### Thrombopoietin receptor agonists for the management of tyrosine kinase inhibitor-induced thrombocytopenia in chronic myeloid leukemia: a narrative review.
+- **Rivista**: Frontiers in oncology | **Tipo**: Linee guida / consenso
+- Impact score: 12
+- PMID: 43201971 | 10.3389/fonc.2026.2014359
+- Link PubMed: https://pubmed.ncbi.nlm.nih.gov/43201971/
+- Open Access (Europe PMC/PMC): sì (PMC13875656)
+
+**Mini-riassunto (da abstract, estrattivo):**
+- Tipo di studio/popolazione: Direct evidence is limited to one prospective single-arm trial (15 patients), one retrospective cohort (21 patients), and case reports, all using eltrombopag.
+- Risultato chiave: Platelet responses occurred in 12/15 (80%) and 16/21 (76.2%), but response definitions differed, relative dose intensity was not standardized, and molecular outcomes were not prespecified.
+- Rilevanza clinica: A 2026 case describes monitored coadministration with low-dose ponatinib, which does not negate this signal.
 
 **Riassunto aggiuntivo (full text Open Access, estrattivo):**
-- Metodi (full text OA): Cases were eligible if patients were ≥ 18 years of age, had a confirmed diagnosis of Ph + CML-CP.
-- Risultato principale (full text OA): Case #6, a 37-year-old woman with CML (low risk score, ELTS) was enrolled in a clinical trial with nilotinib, achieving MMR.
-- Dettaglio utile (full text OA): In addition, some reports highlight the possibility to reach treatment free remission with asciminib even in patients highly pretreated [37].
-- Messaggio clinico (full text OA): Asciminib risk of AOEs is low as the rates of these events reported in the update results of phase I [18] and ASCEMBL [20] trials were, respectively, 8.7% (4.3% grade 3) and 5.1%.
+- Metodi (full text OA): Targeted searches of PubMed/MEDLINE, Embase, and Scopus were conducted through 11 August 2026.
+- Risultato principale (full text OA): Direct evidence is limited to one prospective single-arm trial (15 patients), one retrospective cohort (21 patients), and case reports, all using eltrombopag.
+- Dettaglio utile (full text OA): Platelet responses occurred in 12/15 (80%) and 16/21 (76.2%), but response definitions differed, relative dose intensity was not standardized, and molecular outcomes were not prespecified.
+- Messaggio clinico (full text OA): Randomized evidence is absent, and no CML-specific data support other TPO-RAs.
 
 ---
